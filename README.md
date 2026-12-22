@@ -1,5 +1,5 @@
-> **This repository is no longer maintained.** It has been archived and receives no updates or security fixes.
-> Retired as part of Shopify's open source cleanup: https://cyber-code-red-oss-burndown.quick.shopify.io/
+> [!WARNING]
+> **This repository is no longer maintained.** Shopify archived it in December 2026, and it receives no updates or security fixes.
 
 # Tracky
 ### Record an ARKit session for reconstruction in Blender
